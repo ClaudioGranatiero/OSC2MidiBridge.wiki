@@ -26,6 +26,7 @@ So I mapped the BCR in this manner:
 4. fourth row: controls Bus2 levels (phones B)
 
 ### Buttons:
-I assigned a button as "Bank Switch", so, if pressed, the channels controlled are 9-16 instead of 1-8. I will use this rarely, but it can be useful.
+I assigned a button as "Bank Switch", so, if pressed, the channels controlled are 9-16 instead of 1-8. I will use this rarely, but it can be useful. With a second press the controllers are associate to Return level of Fx and Aux bus.
 First row has natively a "group" mechanism: I use a button to select between "Levels", "Pan" and "Send to FX" for every channel (the fourth group is actually unassigned).
+Under the first row of controllers there are 2 buttons for every channel: I assigned these to "Mute" and "Solo" functions
 The 4 buttons next to the third row of controllers are the "Fx select": the third row controls (and reflect) the value of some parameters of the selected Fx: a "shift" mechanism permits to control 14 parameters for every Fx.
