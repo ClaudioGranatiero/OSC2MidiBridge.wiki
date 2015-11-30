@@ -9,7 +9,7 @@ The bridge itself is quite simple: for every CC received from BCR2000 (when I mo
 Everything is written around my personal needs, but I think that the code could be easily bended to everyone else liking.
 
 ## Bus & Channels
-The XR18 has 6 "general purpose" mono bus, a stereo "Master LR" bus, a stereo "Aux" bus and 4 stereo "FX bus".
+The XR18 has 6 "general purpose" bus, a stereo "Master LR" bus, a "Aux" bus and 4 "FX bus".
 My workflow is to use "Master LR" to send the mix to the P.A. and 2 of the general purpose bus as "personal monitor" for my band (we are a duo, so only 2 monitor are needed). I use 8 channels (bass, guitar, voice, drums, keyboards, basspedals, click and sounds). The first 3 channels (bass, guitar, voice) are physical, analogic instruments which enter in XR18 through its analog input. The others channels (drums, keyboards, basspedals, click and sounds) are digitally generated from my computer thanks to "Ableton Live" and passed to XR18 via USB.
 
 So I need to have control of 8 channels on 3 bus.
@@ -26,7 +26,13 @@ So I mapped the BCR in this manner:
 4. fourth row: controls Bus2 levels (phones B)
 
 ### Buttons:
-I assigned a button as "Bank Switch", so, if pressed, the channels controlled are 9-16 instead of 1-8. I will use this rarely, but it can be useful. With a second press the controllers are associate to Return level of Fx and Aux bus.
+Every button in BCR2000 has a red led as feedback.
 First row has natively a "group" mechanism: I use a button to select between "Levels", "Pan" and "Send to FX" for every channel (the fourth group is actually unassigned).
+The first row encoders are "push encoders", it means they can be pressed as a button (without a led as feedback). I have not yet assigned a function to this feature.
+I assigned a button (in the block of 4 buttons on the right, marked as "Edit", "Learn", "Store", "Exit") as "Bank Switch", so, if pressed, the channels controlled are 9-16 instead of 1-8. The led will stay on. I will use this rarely, but it can be useful. 
+With a second press the controllers are associate to Return level of Fx and Aux bus. In that case the led of the button will blink. With another press the button will turn off and channels to 1-8.
+
 Under the first row of controllers there are 2 buttons for every channel: I assigned these to "Mute" and "Solo" functions
+
 The 4 buttons next to the third row of controllers are the "Fx select": the third row controls (and reflect) the value of some parameters of the selected Fx: a "shift" mechanism permits to control 14 parameters for every Fx.
+
