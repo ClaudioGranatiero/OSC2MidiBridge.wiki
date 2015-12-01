@@ -15,6 +15,7 @@ My workflow is to use "Master LR" to send the mix to the P.A. and 2 of the gener
 So I need to have control of 8 channels on 3 bus.
 
 ## BCR2000
+![](https://media.music-group.com/media/PLM/data/images/products/P0245/1800Wx1800H/BCR2000_P0245_Right_L.png)
 The BCR2000 has essentially 4 rows of 8 rotary controllers, plus a lot of buttons and some "grouping" mechanism.
 My BCR2000, in particular, ha a faulty controller: the first (from left) controller of the third (from top) row.
 So, the third row is not completely usable for my immediate needs, I will use that on for other purposes.
